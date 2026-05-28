@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cuero Noble | Botines CAT para hombre en Cusco</title>
+    <meta name="description" content="Catálogo de botines y botas CAT para hombre con atención personalizada por WhatsApp en Cusco." />
+    <meta name="theme-color" content="#181411" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Cuero Noble | Botines CAT para hombre en Cusco" />
+    <meta property="og:description" content="Modelos seleccionados, oferta especial y pedidos coordinados por WhatsApp desde Cusco." />
+    <meta property="og:image" content="assets/placeholder-boot.png" />
+    <meta property="og:locale" content="es_PE" />
+
+    <link rel="stylesheet" href="styles.css" />
+    <script src="products.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header" id="inicio">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio de Cuero Noble">
+        <span class="brand-mark">CN</span>
+        <span>Cuero Noble</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-controls="main-nav" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Menú principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#como-comprar">Cómo comprar</a>
+        <a href="#ubicacion">Ubicación</a>
+        <a href="#preguntas">Preguntas frecuentes</a>
+      </nav>
+
+      <a class="header-whatsapp" href="https://wa.me/51929502963" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+    </header>
+
+    <main>
+      <section class="hero section-pad">
+        <div class="hero-content">
+          <p class="eyebrow">Botines y botas CAT para hombre</p>
+          <h1>Botines CAT para hombre con estilo, resistencia y precio especial</h1>
+          <p class="hero-subtitle">Modelos seleccionados, atención personalizada y pedidos coordinados por WhatsApp desde Cusco.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#catalogo">Ver catálogo</a>
+            <a class="btn btn-dark" href="https://wa.me/51929502963" target="_blank" rel="noopener">Consultar disponibilidad</a>
+          </div>
+        </div>
+
+        <div class="hero-product" aria-hidden="true">
+          <span class="hero-offer">-35%</span>
+          <img src="https://media.falabella.com/falabellaPE/20970730_1/w=1200,h=1200,fit=cover" alt="" onerror="this.onerror=null; this.src='assets/placeholder-boot.png';" />
+        </div>
+      </section>
+
+      <section class="trust-strip" aria-label="Beneficios de compra">
+        <article>
+          <span>01</span>
+          <p>Atención personalizada por WhatsApp</p>
+        </article>
+        <article>
+          <span>02</span>
+          <p>Confirmación de talla antes del pedido</p>
+        </article>
+        <article>
+          <span>03</span>
+          <p>Entrega de 2 a 5 días hábiles según cercanía</p>
+        </article>
+        <article>
+          <span>04</span>
+          <p>Punto de atención en Cusco</p>
+        </article>
+      </section>
+
+      <section class="catalog section-pad" id="catalogo">
+        <div class="section-heading">
+          <p class="eyebrow">Productos destacados</p>
+          <h2>Elige tu modelo CAT</h2>
+          <p>Revisa fotos, tallas y precio referencial. La disponibilidad final se confirma por WhatsApp antes de coordinar cualquier pedido.</p>
+        </div>
+
+        <div class="filters" aria-label="Filtros del catálogo">
+          <label class="field">
+            <span>Buscar</span>
+            <input id="searchInput" type="search" placeholder="Buscar por nombre o modelo" autocomplete="off" />
+          </label>
+          <label class="field">
+            <span>Modelo</span>
+            <select id="modelFilter">
+              <option value="all">Todos</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Precio</span>
+            <select id="priceFilter">
+              <option value="all">Todos</option>
+              <option value="confirmed">Con oferta visible</option>
+              <option value="pending">Consultar disponibilidad</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Talla</span>
+            <select id="sizeFilter">
+              <option value="all">Todas</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="catalog-meta">
+          <p id="productCount">6 modelos disponibles para consulta</p>
+          <button class="link-button" type="button" id="resetFilters">Limpiar filtros</button>
+        </div>
+
+        <div class="catalog-help">
+          <div>
+            <strong>¿Buscas otro modelo CAT?</strong>
+            <span>Estamos agregando nuevos modelos. Si tienes una referencia, color o talla en particular, consúltanos por WhatsApp.</span>
+          </div>
+          <a href="https://wa.me/51929502963?text=Hola%20Cuero%20Noble%2C%20estoy%20buscando%20un%20modelo%20CAT%20en%20particular.%20Quisiera%20consultar%20opciones%2C%20tallas%20y%20disponibilidad.%20Estoy%20en%20%5Bindicar%20ciudad%20o%20distrito%5D." target="_blank" rel="noopener">Consultar modelo</a>
+        </div>
+
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+        <p class="empty-state" id="emptyState" hidden>No encontramos modelos con esos filtros. Escríbenos por WhatsApp y te ayudamos a revisar alternativas.</p>
+      </section>
+
+      <section class="request-model section-pad">
+        <div class="request-content">
+          <p class="eyebrow">Más modelos en camino</p>
+          <h2>Estamos agregando nuevos botines y botas CAT al catálogo.</h2>
+          <p>Si buscas un modelo, color o talla específica que aún no aparece aquí, escríbenos por WhatsApp. Podemos ayudarte a revisar opciones disponibles antes de coordinar.</p>
+        </div>
+        <a class="btn btn-primary" href="https://wa.me/51929502963?text=Hola%20Cuero%20Noble%2C%20estoy%20buscando%20un%20modelo%20CAT%20en%20particular.%20Quisiera%20consultar%20si%20pueden%20ayudarme%20a%20revisar%20opciones%2C%20tallas%20y%20precio%20actual.%20Estoy%20en%20%5Bindicar%20ciudad%20o%20distrito%5D." target="_blank" rel="noopener">Consultar un modelo específico</a>
+      </section>
+
+      <section class="process section-pad" id="como-comprar">
+        <div class="section-heading">
+          <p class="eyebrow">Compra clara</p>
+          <h2>Cómo comprar</h2>
+          <p>Antes de confirmar cualquier pedido, verificamos contigo la talla, disponibilidad y tiempo estimado de llegada. Así compras con mayor seguridad y sin confusiones.</p>
+        </div>
+
+        <div class="steps">
+          <article>
+            <span>1</span>
+            <h3>Elige el modelo</h3>
+            <p>Revisa el catálogo y guarda el nombre del botín o bota que te interesa.</p>
+          </article>
+          <article>
+            <span>2</span>
+            <h3>Consulta por WhatsApp</h3>
+            <p>Te ayudamos a revisar talla, color y disponibilidad actual.</p>
+          </article>
+          <article>
+            <span>3</span>
+            <h3>Confirmamos el pedido</h3>
+            <p>Coordinamos precio vigente y tiempo estimado antes de avanzar.</p>
+          </article>
+          <article>
+            <span>4</span>
+            <h3>Entrega o recojo</h3>
+            <p>Definimos entrega o recojo en punto de atención según tu caso.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="info-band section-pad" id="ubicacion">
+        <div class="info-card location-card">
+          <p class="eyebrow">Ubicación</p>
+          <h2>Estamos en Cusco, Av. Collasuyo, paradero Primero de Mayo.</h2>
+          <p>No contamos con tienda física como tal, pero sí con un punto de atención y conexión para coordinar pedidos, consultas y entregas.</p>
+          <a class="btn btn-primary" href="https://wa.me/51929502963" target="_blank" rel="noopener">Coordinar atención por WhatsApp</a>
+        </div>
+        <div class="map-card" aria-label="Punto de atención en Cusco">
+          <span>Cuero Noble</span>
+          <strong>Cusco</strong>
+          <p>Av. Collasuyo, paradero Primero de Mayo</p>
+        </div>
+      </section>
+
+      <section class="delivery section-pad">
+        <div class="section-heading">
+          <p class="eyebrow">Tiempos de entrega</p>
+          <h2>Coordinación responsable</h2>
+          <p>El tiempo estimado de llegada depende de la cercanía y disponibilidad del modelo. En la mayoría de casos, los pedidos llegan entre 2 y 5 días hábiles. Para zonas más alejadas, el plazo puede extenderse hasta 10 días hábiles como máximo.</p>
+        </div>
+      </section>
+
+      <section class="security section-pad">
+        <div class="section-heading">
+          <p class="eyebrow">Seguridad y confianza</p>
+          <h2>Atención directa antes de coordinar</h2>
+          <p>Trabajamos con atención personalizada por WhatsApp, confirmación previa de talla y disponibilidad, y seguimiento del pedido hasta la entrega.</p>
+        </div>
+        <div class="security-grid">
+          <article>Atención directa y personalizada.</article>
+          <article>Confirmación previa de talla y disponibilidad.</article>
+          <article>Seguimiento del pedido.</article>
+          <article>Comunicación clara antes de realizar cualquier coordinación.</article>
+          <article>Precios sujetos a stock y disponibilidad.</article>
+        </div>
+      </section>
+
+      <section class="faq section-pad" id="preguntas">
+        <div class="section-heading">
+          <p class="eyebrow">Preguntas frecuentes</p>
+          <h2>Respuestas rápidas</h2>
+        </div>
+        <div class="faq-grid">
+          <details>
+            <summary>¿Tienen tienda física?</summary>
+            <p>No contamos con tienda física como tal, pero sí con un punto de atención y conexión en Cusco para coordinar pedidos, consultas y entregas.</p>
+          </details>
+          <details>
+            <summary>¿Cuánto demora mi pedido?</summary>
+            <p>Los pedidos llegan dependiendo de la cercanía: de 2 a 5 días hábiles en la mayoría de casos. En zonas más alejadas puede tomar hasta 10 días hábiles como máximo.</p>
+          </details>
+          <details>
+            <summary>¿El precio es fijo?</summary>
+            <p>Los precios se calculan sobre el precio de lista con una oferta especial del 35%, sujetos a disponibilidad del modelo.</p>
+          </details>
+          <details>
+            <summary>¿Cómo consulto mi talla?</summary>
+            <p>Escríbenos por WhatsApp indicando el modelo y tu talla habitual. Revisamos disponibilidad antes de coordinar.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <aside class="chatbot" aria-label="Chatbot de preguntas frecuentes">
+      <button class="chatbot-toggle" id="chatbotToggle" type="button" aria-expanded="false" aria-controls="chatbotPanel">
+        <span>FAQ</span>
+      </button>
+      <div class="chatbot-panel" id="chatbotPanel" hidden>
+        <div class="chatbot-header">
+          <div>
+            <strong>Asistente Cuero Noble</strong>
+            <span>Respuestas rápidas</span>
+          </div>
+          <button type="button" id="chatbotClose" aria-label="Cerrar chatbot">×</button>
+        </div>
+        <div class="chatbot-messages" id="chatbotMessages">
+          <p class="bot-message">Hola, puedo ayudarte con tienda, ubicación, tiempos, tallas, stock o compra por WhatsApp.</p>
+        </div>
+        <div class="quick-replies" id="quickReplies"></div>
+        <form class="chatbot-form" id="chatbotForm">
+          <input id="chatbotInput" type="text" placeholder="Escribe tu pregunta" autocomplete="off" />
+          <button type="submit">Enviar</button>
+        </form>
+      </div>
+    </aside>
+
+    <a class="floating-whatsapp" href="https://wa.me/51929502963" target="_blank" rel="noopener" aria-label="Consultar por WhatsApp">
+      WhatsApp
+    </a>
+
+    <div class="gallery-modal" id="galleryModal" hidden>
+      <div class="gallery-backdrop" data-gallery-close></div>
+      <section class="gallery-dialog" role="dialog" aria-modal="true" aria-labelledby="galleryTitle">
+        <button class="gallery-close" type="button" data-gallery-close aria-label="Cerrar galería">×</button>
+        <div class="gallery-viewer">
+          <button class="gallery-arrow" type="button" data-gallery-prev aria-label="Imagen anterior">‹</button>
+          <img id="galleryImage" src="assets/placeholder-boot.png" alt="" />
+          <button class="gallery-arrow" type="button" data-gallery-next aria-label="Imagen siguiente">›</button>
+        </div>
+        <div class="gallery-info">
+          <p class="eyebrow">Galería del producto</p>
+          <h2 id="galleryTitle">Modelo CAT</h2>
+          <p id="galleryMeta"></p>
+          <div class="gallery-thumbs" id="galleryThumbs"></div>
+          <a class="btn btn-primary" id="galleryWhatsapp" href="https://wa.me/51929502963" target="_blank" rel="noopener">Consultar este modelo</a>
+        </div>
+      </section>
+    </div>
+
+    <footer class="site-footer">
+      <div>
+        <strong>Cuero Noble</strong>
+        <p>Catálogo referencial. Precios, tallas y disponibilidad sujetos a confirmación por WhatsApp.</p>
+      </div>
+      <div>
+        <p>WhatsApp: 929502963</p>
+        <p>Cusco, Av. Collasuyo, paradero Primero de Mayo</p>
+      </div>
+      <nav aria-label="Links rápidos">
+        <a href="#inicio">Inicio</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#como-comprar">Cómo comprar</a>
+        <a href="#ubicacion">Ubicación</a>
+        <a href="#preguntas">Preguntas frecuentes</a>
+      </nav>
+    </footer>
+  </body>
+</html>
